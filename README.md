@@ -1,6 +1,11 @@
 # AI Coding Agent
 
-An autonomous coding agent that takes a single, open-ended product request,
+## Demo Video
+
+Watch the agent explore the target repo, plan, implement, and verify its own work:
+https://drive.google.com/file/d/1tqc-JrDLEKOKc6hj6__deo6v74Ko6WHJ/view?usp=sharing
+
+#An autonomous coding agent that takes a single, open-ended product request,
 explores an unfamiliar codebase, plans a change, implements it, and reports
 back — with no further human guidance in the loop.
 
